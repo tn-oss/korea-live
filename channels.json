@@ -2027,6 +2027,15 @@
     },
     {
         "group": "예능(다시보기)",
+        "logo": "https://www.kdrama.pw/img/videos/200x285/52437.jpg",
+        "name": "끼리끼리2 제1회 26/12/17",
+        "title": "끼리끼리2 제1회 26/12/17",
+        "uris": [
+            "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/끼리끼리2_제1회 26_12_17.m3u8"
+        ]
+    },
+    {
+        "group": "예능(다시보기)",
         "logo": "https://www.kdrama.pw/img/videos/200x285/52106.jpg",
         "name": "티처스3 : 재수전쟁 제10회 26/12/18",
         "title": "티처스3 : 재수전쟁 제10회 26/12/18",
@@ -2914,15 +2923,6 @@
         "title": "개그 콘서트 제150회 26/12/07",
         "uris": [
             "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/개그 콘서트_제150회 26_12_07.m3u8"
-        ]
-    },
-    {
-        "group": "예능(다시보기)",
-        "logo": "https://www.kdrama.pw/img/videos/200x285/52361.jpg",
-        "name": "2026 천하장사 씨름대축제 금강장사 26/12/05",
-        "title": "2026 천하장사 씨름대축제 금강장사 26/12/05",
-        "uris": [
-            "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/2026 천하장사 씨름대축제_금강장사 26_12_05.m3u8"
         ]
     },
     {

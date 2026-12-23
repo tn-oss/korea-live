@@ -1136,6 +1136,15 @@
   },
   {
     "group": "드라마(다시보기)",
+    "logo": "https://www.kdrama.pw/img/videos/200x285/52314.jpg",
+    "name": "나인 투 식스 제9회 26/12/23",
+    "title": "나인 투 식스 제9회 26/12/23",
+    "uris": [
+      "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/나인 투 식스_제9회 26_12_23.m3u8"
+    ]
+  },
+  {
+    "group": "드라마(다시보기)",
     "logo": "https://www.kdrama.pw/img/videos/200x285/51899.jpg",
     "name": "욕망의 덫 제84회 26/12/23",
     "title": "욕망의 덫 제84회 26/12/23",
@@ -1276,15 +1285,6 @@
     "title": "KBS 드라마스페셜 2026 사운드:트랙 최종회 26/12/16",
     "uris": [
       "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/KBS 드라마스페셜 2026 사운드_트랙_최종회 26_12_16.m3u8"
-    ]
-  },
-  {
-    "group": "드라마(다시보기)",
-    "logo": "https://www.kdrama.pw/img/videos/200x285/52314.jpg",
-    "name": "나인 투 식스 제8회 26/12/17",
-    "title": "나인 투 식스 제8회 26/12/17",
-    "uris": [
-      "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/나인 투 식스_제8회 26_12_17.m3u8"
     ]
   },
   {
@@ -1586,6 +1586,15 @@
   },
   {
     "group": "드라마(다시보기)",
+    "logo": "https://www.kdrama.pw/img/videos/200x285/52314.jpg",
+    "name": "나인 투 식스 제8회 26/12/17",
+    "title": "나인 투 식스 제8회 26/12/17",
+    "uris": [
+      "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/나인 투 식스_제8회 26_12_17.m3u8"
+    ]
+  },
+  {
+    "group": "드라마(다시보기)",
     "logo": "https://www.kdrama.pw/img/videos/200x285/51899.jpg",
     "name": "욕망의 덫 제83회 26/12/22",
     "title": "욕망의 덫 제83회 26/12/22",
@@ -1726,15 +1735,6 @@
     "title": "KBS 드라마스페셜 2026 사운드:트랙 제8회 26/12/16",
     "uris": [
       "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/KBS 드라마스페셜 2026 사운드_트랙_제8회 26_12_16.m3u8"
-    ]
-  },
-  {
-    "group": "드라마(다시보기)",
-    "logo": "https://www.kdrama.pw/img/videos/200x285/52314.jpg",
-    "name": "나인 투 식스 제7회 26/12/16",
-    "title": "나인 투 식스 제7회 26/12/16",
-    "uris": [
-      "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/나인 투 식스_제7회 26_12_16.m3u8"
     ]
   },
   {
@@ -2027,6 +2027,87 @@
   },
   {
     "group": "예능(다시보기)",
+    "logo": "https://www.kdrama.pw/img/videos/200x285/28362.jpg",
+    "name": "라디오스타 제454회 26/12/24",
+    "title": "라디오스타 제454회 26/12/24",
+    "uris": [
+      "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/라디오스타_제454회 26_12_24.m3u8"
+    ]
+  },
+  {
+    "group": "예능(다시보기)",
+    "logo": "https://www.kdrama.pw/img/videos/200x285/52070.jpg",
+    "name": "운명네컷 제13회 26/12/24",
+    "title": "운명네컷 제13회 26/12/24",
+    "uris": [
+      "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/운명네컷_제13회 26_12_24.m3u8"
+    ]
+  },
+  {
+    "group": "예능(다시보기)",
+    "logo": "https://www.kdrama.pw/img/videos/200x285/52399.jpg",
+    "name": "12회 APAN Star Awards 제1회 26/12/24",
+    "title": "12회 APAN Star Awards 제1회 26/12/24",
+    "uris": [
+      "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/12회 APAN Star Awards_제1회 26_12_24.m3u8"
+    ]
+  },
+  {
+    "group": "예능(다시보기)",
+    "logo": "https://www.kdrama.pw/img/videos/200x285/51314.jpg",
+    "name": "개와 늑대의 시간 시즌2 제49회 26/12/24",
+    "title": "개와 늑대의 시간 시즌2 제49회 26/12/24",
+    "uris": [
+      "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/개와 늑대의 시간 시즌2_제49회 26_12_24.m3u8"
+    ]
+  },
+  {
+    "group": "예능(다시보기)",
+    "logo": "https://www.kdrama.pw/img/videos/200x285/52318.jpg",
+    "name": "스피드퀸 제5회 26/12/24",
+    "title": "스피드퀸 제5회 26/12/24",
+    "uris": [
+      "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/스피드퀸_제5회 26_12_24.m3u8"
+    ]
+  },
+  {
+    "group": "예능(다시보기)",
+    "logo": "https://www.kdrama.pw/img/videos/200x285/52274.jpg",
+    "name": "내 새끼의 연애3 제7회 26/12/23",
+    "title": "내 새끼의 연애3 제7회 26/12/23",
+    "uris": [
+      "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/내 새끼의 연애3_제7회 26_12_23.m3u8"
+    ]
+  },
+  {
+    "group": "예능(다시보기)",
+    "logo": "https://www.kdrama.pw/img/videos/200x285/28209.jpg",
+    "name": "슈퍼맨이 돌아왔다 제493회 26/12/23",
+    "title": "슈퍼맨이 돌아왔다 제493회 26/12/23",
+    "uris": [
+      "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/슈퍼맨이 돌아왔다_제493회 26_12_23.m3u8"
+    ]
+  },
+  {
+    "group": "예능(다시보기)",
+    "logo": "https://www.kdrama.pw/img/videos/200x285/52450.jpg",
+    "name": "팬덤 제3회 26/12/23",
+    "title": "팬덤 제3회 26/12/23",
+    "uris": [
+      "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/팬덤_제3회 26_12_23.m3u8"
+    ]
+  },
+  {
+    "group": "예능(다시보기)",
+    "logo": "https://www.kdrama.pw/img/videos/200x285/51452.jpg",
+    "name": "유 퀴즈 온 더 블럭 2026 제43회 26/12/23",
+    "title": "유 퀴즈 온 더 블럭 2026 제43회 26/12/23",
+    "uris": [
+      "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/유 퀴즈 온 더 블럭 2026_제43회 26_12_23.m3u8"
+    ]
+  },
+  {
+    "group": "예능(다시보기)",
     "logo": "https://www.kdrama.pw/img/videos/200x285/50958.jpg",
     "name": "잡학자들 제54회 26/12/23",
     "title": "잡학자들 제54회 26/12/23",
@@ -2113,15 +2194,6 @@
     "title": "옥탑방의 문제아들 제339회 26/12/22",
     "uris": [
       "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/옥탑방의 문제아들_제339회 26_12_22.m3u8"
-    ]
-  },
-  {
-    "group": "예능(다시보기)",
-    "logo": "https://www.kdrama.pw/img/videos/200x285/52450.jpg",
-    "name": "팬덤 제2회 26/12/22",
-    "title": "팬덤 제2회 26/12/22",
-    "uris": [
-      "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/팬덤_제2회 26_12_22.m3u8"
     ]
   },
   {
@@ -2828,24 +2900,6 @@
   },
   {
     "group": "예능(다시보기)",
-    "logo": "https://www.kdrama.pw/img/videos/200x285/28362.jpg",
-    "name": "라디오스타 제453회 26/12/17",
-    "title": "라디오스타 제453회 26/12/17",
-    "uris": [
-      "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/라디오스타_제453회 26_12_17.m3u8"
-    ]
-  },
-  {
-    "group": "예능(다시보기)",
-    "logo": "https://www.kdrama.pw/img/videos/200x285/52070.jpg",
-    "name": "운명네컷 제12회 26/12/17",
-    "title": "운명네컷 제12회 26/12/17",
-    "uris": [
-      "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/운명네컷_제12회 26_12_17.m3u8"
-    ]
-  },
-  {
-    "group": "예능(다시보기)",
     "logo": "https://www.kdrama.pw/img/videos/200x285/52406.jpg",
     "name": "산독기 프로젝트 제6회 26/12/17",
     "title": "산독기 프로젝트 제6회 26/12/17",
@@ -2873,20 +2927,20 @@
   },
   {
     "group": "예능(다시보기)",
-    "logo": "https://www.kdrama.pw/img/videos/200x285/52076.jpg",
-    "name": "서인영의 유행꼰대 제11회 26/12/17",
-    "title": "서인영의 유행꼰대 제11회 26/12/17",
+    "logo": "https://www.kdrama.pw/img/videos/200x285/28362.jpg",
+    "name": "라디오스타 제453회 26/12/17",
+    "title": "라디오스타 제453회 26/12/17",
     "uris": [
-      "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/서인영의 유행꼰대_제11회 26_12_17.m3u8"
+      "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/라디오스타_제453회 26_12_17.m3u8"
     ]
   },
   {
     "group": "예능(다시보기)",
-    "logo": "https://www.kdrama.pw/img/videos/200x285/51452.jpg",
-    "name": "유 퀴즈 온 더 블럭 2026 제42회 26/12/16",
-    "title": "유 퀴즈 온 더 블럭 2026 제42회 26/12/16",
+    "logo": "https://www.kdrama.pw/img/videos/200x285/52070.jpg",
+    "name": "운명네컷 제12회 26/12/17",
+    "title": "운명네컷 제12회 26/12/17",
     "uris": [
-      "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/유 퀴즈 온 더 블럭 2026_제42회 26_12_16.m3u8"
+      "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/운명네컷_제12회 26_12_17.m3u8"
     ]
   },
   {
@@ -2909,11 +2963,11 @@
   },
   {
     "group": "예능(다시보기)",
-    "logo": "https://www.kdrama.pw/img/videos/200x285/52414.jpg",
-    "name": "트롯뮤직어워즈 2026 제1회 26/12/17",
-    "title": "트롯뮤직어워즈 2026 제1회 26/12/17",
+    "logo": "https://www.kdrama.pw/img/videos/200x285/52274.jpg",
+    "name": "내 새끼의 연애3 제6회 26/12/16",
+    "title": "내 새끼의 연애3 제6회 26/12/16",
     "uris": [
-      "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/트롯뮤직어워즈 2026_제1회 26_12_17.m3u8"
+      "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/내 새끼의 연애3_제6회 26_12_16.m3u8"
     ]
   },
   {
@@ -2923,6 +2977,24 @@
     "title": "슈퍼맨이 돌아왔다 제492회 26/12/16",
     "uris": [
       "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/슈퍼맨이 돌아왔다_제492회 26_12_16.m3u8"
+    ]
+  },
+  {
+    "group": "예능(다시보기)",
+    "logo": "https://www.kdrama.pw/img/videos/200x285/52450.jpg",
+    "name": "팬덤 제2회 26/12/22",
+    "title": "팬덤 제2회 26/12/22",
+    "uris": [
+      "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/팬덤_제2회 26_12_22.m3u8"
+    ]
+  },
+  {
+    "group": "예능(다시보기)",
+    "logo": "https://www.kdrama.pw/img/videos/200x285/51452.jpg",
+    "name": "유 퀴즈 온 더 블럭 2026 제42회 26/12/16",
+    "title": "유 퀴즈 온 더 블럭 2026 제42회 26/12/16",
+    "uris": [
+      "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/유 퀴즈 온 더 블럭 2026_제42회 26_12_16.m3u8"
     ]
   },
   {
@@ -3013,15 +3085,6 @@
     "title": "옥탑방의 문제아들 제338회 26/12/15",
     "uris": [
       "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/옥탑방의 문제아들_제338회 26_12_15.m3u8"
-    ]
-  },
-  {
-    "group": "예능(다시보기)",
-    "logo": "https://www.kdrama.pw/img/videos/200x285/52450.jpg",
-    "name": "팬덤 제1회 26/12/21",
-    "title": "팬덤 제1회 26/12/21",
-    "uris": [
-      "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/팬덤_제1회 26_12_21.m3u8"
     ]
   },
   {
@@ -3638,24 +3701,6 @@
   },
   {
     "group": "예능(다시보기)",
-    "logo": "https://www.kdrama.pw/img/videos/200x285/28362.jpg",
-    "name": "라디오스타 제452회 26/12/10",
-    "title": "라디오스타 제452회 26/12/10",
-    "uris": [
-      "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/라디오스타_제452회 26_12_10.m3u8"
-    ]
-  },
-  {
-    "group": "예능(다시보기)",
-    "logo": "https://www.kdrama.pw/img/videos/200x285/52070.jpg",
-    "name": "운명네컷 제11회 26/12/10",
-    "title": "운명네컷 제11회 26/12/10",
-    "uris": [
-      "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/운명네컷_제11회 26_12_10.m3u8"
-    ]
-  },
-  {
-    "group": "예능(다시보기)",
     "logo": "https://www.kdrama.pw/img/videos/200x285/52406.jpg",
     "name": "산독기 프로젝트 제5회 26/12/17",
     "title": "산독기 프로젝트 제5회 26/12/17",
@@ -3679,51 +3724,6 @@
     "title": "서장훈의 이웃집 백만장자 시즌2 제57회 26/12/10",
     "uris": [
       "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/서장훈의 이웃집 백만장자 시즌2_제57회 26_12_10.m3u8"
-    ]
-  },
-  {
-    "group": "예능(다시보기)",
-    "logo": "https://www.kdrama.pw/img/videos/200x285/52076.jpg",
-    "name": "서인영의 유행꼰대 제10회 26/12/03",
-    "title": "서인영의 유행꼰대 제10회 26/12/03",
-    "uris": [
-      "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/서인영의 유행꼰대_제10회 26_12_03.m3u8"
-    ]
-  },
-  {
-    "group": "예능(다시보기)",
-    "logo": "https://www.kdrama.pw/img/videos/200x285/51452.jpg",
-    "name": "유 퀴즈 온 더 블럭 2026 제41회 26/12/09",
-    "title": "유 퀴즈 온 더 블럭 2026 제41회 26/12/09",
-    "uris": [
-      "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/유 퀴즈 온 더 블럭 2026_제41회 26_12_09.m3u8"
-    ]
-  },
-  {
-    "group": "예능(다시보기)",
-    "logo": "https://www.kdrama.pw/img/videos/200x285/51314.jpg",
-    "name": "개와 늑대의 시간 시즌2 제47회 26/12/10",
-    "title": "개와 늑대의 시간 시즌2 제47회 26/12/10",
-    "uris": [
-      "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/개와 늑대의 시간 시즌2_제47회 26_12_10.m3u8"
-    ]
-  },
-  {
-    "group": "예능(다시보기)",
-    "logo": "https://www.kdrama.pw/img/videos/200x285/52318.jpg",
-    "name": "스피드퀸 제3회 26/12/10",
-    "title": "스피드퀸 제3회 26/12/10",
-    "uris": [
-      "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/스피드퀸_제3회 26_12_10.m3u8"
-    ]
-  },
-  {
-    "group": "예능(다시보기)",
-    "logo": "https://www.kdrama.pw/img/videos/200x285/28209.jpg",
-    "name": "슈퍼맨이 돌아왔다 제491회 26/12/09",
-    "title": "슈퍼맨이 돌아왔다 제491회 26/12/09",
-    "uris": [
-      "https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/슈퍼맨이 돌아왔다_제491회 26_12_09.m3u8"
     ]
   },
   {

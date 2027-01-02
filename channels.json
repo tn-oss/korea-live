@@ -5,7 +5,7 @@
         "name": "KBS1",
         "title": "KBS1",
         "uris": [
-            "http://43.164.132.11/kakaotv/get_channel.php?channel=kbs1"
+            "https://74.211.97.119/wavve/W2AlV5wxgy5VM7EnlwNQyKgK3qME4QsBPef2FtgDPg0/kbs1.m3u8"
         ],
         "headers": {
             "cookie": "kbs1_replace_cookie",
@@ -18,7 +18,7 @@
         "name": "KBS2",
         "title": "KBS2",
         "uris": [
-            "http://43.164.132.11/kakaotv/get_channel.php?channel=kbs2"
+            "https://74.211.97.119/wavve/W2AlV5wxgy5VM7EnlwNQyKgK3qME4QsBPef2FtgDPg0/kbs2_w.m3u8"
         ],
         "headers": {
             "cookie": "kbs2_replace_cookie",
@@ -31,7 +31,7 @@
         "name": "SBS",
         "title": "SBS",
         "uris": [
-            "http://43.164.132.11/kakaotv/get_channel.php?channel=sbs"
+            "https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/SBS-kako/index.m3u8"
         ],
         "headers": {
             "cookie": "wave_sbs_cookie",
@@ -44,7 +44,7 @@
         "name": "MBC",
         "title": "MBC",
         "uris": [
-            "http://43.164.132.11/kakaotv/get_channel.php?channel=mbc"
+            "https://74.211.97.119/wavve/W2AlV5wxgy5VM7EnlwNQyKgK3qME4QsBPef2FtgDPg0/mbc_w.m3u8"
         ],
         "headers": {
             "cookie": "mbc_replace_cookie",
@@ -57,7 +57,7 @@
         "name": "연합뉴스",
         "title": "연합뉴스",
         "uris": [
-            "https://tving-live-o2-ktcdn.tving.com/o2/v1/019dd8deb9f5153d7865157cdbfbd6/019dd8df3d75153d7865157cdbfbd9/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTMxMjUyfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=NajpWCk01YJ5J34HB1XfLuXkRfbPar1Mxp3XKR9fVNRnuElDxJhQcYYr9FDQYFNMztSnbwv2KEK~mB9lc67K3q5SQtEamy6tzGqaaGxlROKUAdd0QPaFW0rSMF5UOmemsbYaWwAfMeUa4AXlIYICwgh936GIUbjLae5L3ljuQenW1aGTW67w5jys1L7m0o4LGdm2zkJxic~SNyuZIpsO2J~xxtuniPzjJz9j7ZGZ2flAZgnXAiJPkeBbPgJ4t3Jt8HBRU311KMSIeRJ6Hb8kGfioCb6N4uVtk0hB~IF1B0SC-5pSysLTxiJZFb9MfrS9LjMzSoN-v4XvaNep4XBZLg__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
+            "https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/yna/index.m3u8"
         ],
         "headers": {
             "cookie": "yna_replace_cookie",
@@ -70,7 +70,7 @@
         "name": "TV조선",
         "title": "TV조선",
         "uris": [
-            "https://tving-live-o2-ktcdn.tving.com/o2/v1/019db8e33fa3153d7865047a0cd4/019dd8d81815153d7865157cdbfbd4/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTMxMTU4fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=E9L~4GcfkUHDS9mjmgWY2j6~XqbtQAWn5e2We9RwWrTldYdodX8Oo-PVfYd19tA0M7E-dIrZuG-89rH7pBLl2rsp9AbUTLov038oKkyYQeu5pNR2Spp~-P1L9zPIUELp5eZKAdH8BRCtRgpL~THlkoa~d500n14vv2q7NNWBr8ayq4xtXnqCb5qhaZp0V64CZfrOi-cnIO6o0ChmhEdiou4lBKLYInaSb40-2JiQpd4ZzyRREfXTcScoU2H9YNF4mX7SMWcfwZ8REz~131RB1kVPY-CP4ZgCsG79mMwleS4DwhE9QGahpmH-xwhAPPeWZRIEPK9pyd1IU3F8I-ehPw__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
+            "https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/tvchosun/index.m3u8"
         ],
         "headers": {
             "cookie": "tvchosun_replace_cookie",
@@ -83,7 +83,7 @@
         "name": "TV조선2",
         "title": "TV조선2",
         "uris": [
-            "https://tving-live-o2-skcdn.tving.com/o2/v1/019db8e5ba6c153d7865047a0cd7/019dd8e67247153d7865157cdbfbdc/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLXNrY2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTMxMTcwfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=iT6E7XyctF~70xiCfA-UeUX6kuvw3WsqRnj-5s3uyu3w9zj-kD-io74aFpa43uFdCKinzq89I6Kvkl2pGUmT~BGeMt8kAN-Q3V4NRwnn-MBh8hADr5n7PubwskalO5IY6DS2wrCUOMI~YxtEcx7vSmvbyIYbZK6wV8u6Q0eNOQU9ZFcKmU7iIWqiT7ucHjssfd9iiHGC60O5UvbjzZXITyLe9fgTlhFpS~jNuTXLQmmNesRigBBgCgrjSltBC1kejnBP9r81zLtG8CoMeF-sN4r3Iii4Q~UevIOQd02afKdp7M5EsUGOQ3im~MjF9jmcHiZ2fiTE0GlUlyIiyZvt7Q__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
+            "https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/tvchosun2/index.m3u8"
         ],
         "headers": {
             "cookie": "tvchosun2_replace_cookie",
@@ -96,7 +96,7 @@
         "name": "JTBC",
         "title": "JTBC",
         "uris": [
-            "https://tving-live-o2-xcdn.tving.com/o2/v1/019db87e92691eb80e7942932b5bd/019db87f02501eb80e7942932b5c0/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTg5MzEwMTcsInBhdGgiOiIvbzIifQ.uIKCsQXg4Rjq1ey_st5sGTJvQQqkajvtr7EFeRWtKUU"
+            "https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/jtbc/index.m3u8"
         ],
         "headers": {
             "cookie": "jtbc_replace_cookie",
@@ -109,7 +109,7 @@
         "name": "YTN",
         "title": "YTN",
         "uris": [
-            "https://tving-live-o2-ktcdn.tving.com/o2/v1/019db80595b1153d7865047a0ccd/019db8091f9d153d7865047a0cd0/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTMxMDY0fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=WEVjqM81MnMvARpRbepPJCX9SA~b3f8n4Utf2V73DjUwBth4gSFmkVmSgIP6eQXPt6wf~jQTPclUuPcBFmwmBMX4g~lElxceuNtrXu98qQtXi509Zblce5WnlBlaVtQeEotNPcA8rNbfghvdizIp7II~VIJwCACkB8-oLZcsHiZ3cgC9KKHl6~cn5CYytbj8cDYqDIHC0RIlrKiRokKdbw5h5J3K1OsH3ij5O4mEluibyJTQm7Zv7jsoG6wDzgyiNfhOt3tIn~-4VflxmSxUNDIiX70COHEF3sBBSDHQg-tEEVyB5KI3YcQboPxKKnUap931qF4EWQ0i~A~bZBM0oA__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
+            "https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/ytn/index.m3u8"
         ],
         "headers": {
             "cookie": "ytn_replace_cookie",
@@ -122,7 +122,7 @@
         "name": "TVN",
         "title": "TVN",
         "uris": [
-            "https://tving-live-o2-skcdn.tving.com/o2/v1/019d66a3e87f153d786553381d0df/019d66a48657153d786553381d0e2/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLXNrY2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTMxMDk5fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=LzDKbU2aaqP-lIGW7a5QHBWquB~K8e3hOClmakRG9DVE4ryAw9iiwsnxwjrqCUvAya242HhFRgrbrc9z88CBqnJNZe5qjkCWrCtMXiOZFd60gj3em0Lo33Hxzqr1XDy5vdjIjfbMzp7yLf~fcWt-kd1a1Gx4WL0yezM9g2qgZxA12jUbr-kqYLyXRuiwyvt04sKLml3dROsVUnySlBv7fO2P8uYMhNu5p25JMr6jElPRKCV3n2tGSfR4WNvv4ERcTs9IWvkggO5awNode-Ybbsm08MuBsrI2U6F-wpGEoSDg-rmPt1Md-IBQ6FLM5I4BAsmBRoMca7P~m~F~If6LBA__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
+            "https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/tvn/index.m3u8"
         ],
         "headers": {
             "cookie": "tvn_replace_cookie",
@@ -135,7 +135,7 @@
         "name": "MBN",
         "title": "MBN",
         "uris": [
-            "https://tving-live-o2-ktcdn.tving.com/o2/v1/019d8a6c2db1153d786553381d0f4/019dd8e5a2ec1eb80e7925af014fc1/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTMxMTkzfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=TFKc8hbm6ksgMV0Niq257jkA5tuOtqf7Hr8~HI0Et9kFPEHmoJWMFKJuuPCRa4ZfZZ~UgDiv6WDTZ5oyHE5JTGq8cQW5TErchjTajtcIQc9nGmP3ICHC14mMQfxJ4OuXUrhNCP5~z84eeZKJMoWlxPQmkdugkBnGgU1dd29owAV5MYs10vg5CxxKNVoKddF2THSal-wiePaeUvJr08JsybdVQ282rSKk1p1kEuKGWUJrmFuiDUMCx6ptugPs0Zk9PCuTNmpX6tYiulLU8K875Dr6bLOsJhhTXLAkA1-rehjG8y5wZ18nrcj5zXAamcrV4~l6VNxW8ZNCAgi7Ktqj1g__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
+            "https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/mbn/index.m3u8"
         ],
         "headers": {
             "cookie": "mbn_replace_cookie",
@@ -148,7 +148,7 @@
         "name": "채널A",
         "title": "채널A",
         "uris": [
-            "https://tving-live-o2-ktcdn.tving.com/v1/ssai/manifest/01a1e2a5712d153d78652f860f8247/bc99ddb1a1182d8c12f4f4f7018d4fe5/o2/v1/019ed8854c2c1eb80e79cd7979dc2/019ed88d352d153d78653cb4bf7bdc/dmMxX3N0cmVhbTMubTN1OA==/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTMxMjI5fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=KCL~x7YoByil4KmAOcnEj3w5~qXsdMfyOAO-885isq0E1fkHz2WJAcCUnlh~vbE8N~JX0ps2rGijrb88bpl9d-teSCftC~kuiKIdQTL~zXIKTsHnCpqYju~P6j2kQRQ44JiqHgLpvJMwjT8lkDBjrrSYUGThEnF12y6tbggJYFsbONAt~uHYljBEchKYtkgbCzFtJ6mUIAngc1EbqK9AkE3iEneBIfAR9lht7CqT2M5gudeOkduxRvSEeiwpM5bn4xQJt7RLl1RIFarNptf4nKJ0~9p0GQS-v7bQrWWBPnRfIG~PzCKCduw0WTkoYV7GemwEydhrsk8RrjcMo6XFng__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
+            "https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/channela/index.m3u8"
         ],
         "headers": {
             "cookie": "channela_replace_cookie",
@@ -161,7 +161,7 @@
         "name": "EBS",
         "title": "EBS",
         "uris": [
-            "https://tving-live-o2-xcdn.tving.com/o2/v1/019dd8dcc9101eb80e7925af014fba/019dd8dd4784153d7865157cdbfbd5/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTg5MzEyNzYsInBhdGgiOiIvbzIifQ.iYWCJAly38m3YmRrIGIqGsnwYAjWdCaJRuSCCxhG-7s"
+            "https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/ebs/index.m3u8"
         ],
         "headers": {
             "cookie": "ebs_replace_cookie",
@@ -219,7 +219,7 @@
         "name": "KBS뉴스24",
         "title": "KBS뉴스24",
         "uris": [
-            "https://tving-live-o2-xcdn.tving.com/o2/v1/019b91fde7c5153d78651307e41e2a/019b977c8b3a1eb80e79141423fc3b/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTg5MzE0NTksInBhdGgiOiIvbzIifQ.ZDd6xhvOBruYNKzyDj25hRXLGw4cYmOzyZZj_J39ZGk"
+            "https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/kbsnews24/index.m3u8"
         ],
         "headers": {
             "cookie": "kbsnews24_replace_cookie",
@@ -232,7 +232,7 @@
         "name": "SBS 뉴스",
         "title": "SBS 뉴스",
         "uris": [
-            "https://tving-live-o2-xcdn.tving.com/o2/v1/019b974ed45e153d78651307e41e33/019b97555b3a153d78651307e41e38/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTg5MzEwMDUsInBhdGgiOiIvbzIifQ.6ENC92fk3YFn-tyf_dky8s4UN1uitwCxSpLUzSwGav8"
+            "https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/sbsnews/index.m3u8"
         ],
         "headers": {
             "cookie": "sbsnews_replace_cookie",
@@ -245,7 +245,7 @@
         "name": "JTBC2",
         "title": "JTBC2",
         "uris": [
-            "https://tving-live-o2-ktcdn.tving.com/o2/v1/019d6c233d781eb80e796d9bd9cb7/019dd8d54768153d7865157cdbfbd3/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTMxMDI5fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=hhDsHHOfgpSigU4OGqBG9Ag~6TCsRhntZ3J8LHA8A6~Q5MXwjOKomEUmHhB4ZmCpY5Qus0B1gHcILLKV5UmM8b2XU0TuLPdLAfVvhAeIdoq4v73I4Sc3hyZutjEOvvmSBIQa0ktBfOl5qNMBQkZizgaUc4P65QPXbHUbtz85YkqLDtVCQIrsfTezc8K3ZmrBS0cQgd~9FwducblwaoIPhZgjnYoPFrLGKmrNPEB2C9KRhMUYvVIA5qi66wIf1xxMhQ8XFXYcDNE4lxoE14vUeabH~XXzqUX6eRu5Vxlsh8uBQByVUREO5GZXAbmiyhsMqUqsya8Rl6orqiIDEJmfQw__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
+            "https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/jtbc2/index.m3u8"
         ],
         "headers": {
             "cookie": "jtbc2_replace_cookie",
@@ -258,7 +258,7 @@
         "name": "JTBC4",
         "title": "JTBC4",
         "uris": [
-            "https://tving-live-o2-skcdn.tving.com/o2/v1/019dd2ee3a6f1eb80e7925af014fb7/019dd8e4b0c6153d7865157cdbfbdb/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLXNrY2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTMxMDQwfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=BOq9bNuHwDkjNgMSsB1zE1zeaMCzAksPn1fnLZ-z-SclkK2B~pZdeFCtuz8HND~KXiJ42myNCjtbhQkjmdXpRyOp17T47jq4z2bgUprvJmkTNstZAtbKTiCZLQVjVIKgD6XNkUasTj6rW3dJ~vlC8B9mn60xjtA3il9-ZQvNu~Y8Q-uXqqP-JTwCXflmP6pRs~ocS29WFviY4Y~bQO9iwgvKXBiBJdrImvU8tAu9c2MgWZkeJIdlBJaFsCqPidxuBTvCbHm1Q-KUDr4EnG28cP4fAbsiZQ1i9Kq6ut7uNNVvKb3QwRWsIo1ozBGLcp1fa-ZrcD6-dqOvnVfSpYCq4g__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
+            "https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/jtbc4/index.m3u8"
         ],
         "headers": {
             "cookie": "jtbc4_replace_cookie",
@@ -271,7 +271,7 @@
         "name": "JTBC 뉴스",
         "title": "JTBC 뉴스",
         "uris": [
-            "https://tving-live-o2-xcdn.tving.com/o2/v1/019bf8af365e153d78652a264b9f3f/019bf8afd0fe153d78652a264b9f42/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTg5MzEwNTIsInBhdGgiOiIvbzIifQ.Sl-3VnYuGxIWYlY-oK2LFn8xahiIGbKJQ4l1EItIQ7I"
+            "https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/jtbcnews/index.m3u8"
         ],
         "headers": {
             "cookie": "jtbcnews_replace_cookie",
@@ -284,7 +284,7 @@
         "name": "YTN2",
         "title": "YTN2",
         "uris": [
-            "https://tving-live-o2-ktcdn.tving.com/o2/v1/0198ee7226d21eb80e7929b1a2cc44/0198ef058f1b1eb80e7929b1a2cc4a/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTMxMDc2fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=dzCEQTP8PQADFzP27L~ReIYdf~1U9MMiuXS-WXnV8-fZcTMaCeh0tHUV9tX6pgcyMn-cJ8r6NUCVI9daxHlqup6oNY7LsuqjPU4rps9gwcLAI~l6h9NK1tRnnmTt3lz5iOyavMseGI7jJ7oti-BYAfWs~ivvYzfcSuAyN7KVM4Z1~S00khh-RnpBymF3dEsRuAfgk~bQxiCBFb5dTKp0AKdXBeIky10r0Qn3MeTrdl~I6B7ry7PSps-zNN5~tAsMGN1daf8YsoWbdbBK17Z2jhd2462rWH65G99jYZQf3K2~cDVmGZY1pujT7n63-xWJaReCVOhL1szoW1LXSe-03g__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
+            "https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/ytn2/index.m3u8"
         ],
         "headers": {
             "cookie": "ytn2_replace_cookie",
@@ -297,7 +297,7 @@
         "name": "YTN사이언스",
         "title": "YTN사이언스",
         "uris": [
-            "https://tving-live-o2-ktcdn.tving.com/o2/v1/019dd8e7befe153d7865157cdbfbdd/019dd8e85ec7153d7865157cdbfbe0/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTMxMDg3fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=DczI4KqCWemSRtmJcJHGB4R8aBm~zhTvMK-CCP212-4WkRJIYYqYqVZimru0t43oVMcsmlCw0Dx35WuYIKZWk4d2kvtor-m9f6ig1wcwZjZ4OV5uGzkxyxMFX7S92ZMT~MksydFc4eM~5SlyrwCawmdYih7o0q3sXkqguGVvXQghCL1TtJpvug5GFaxKIKyglpdWEIKNfh5Op3L3yBcLyvZ2hBKJv9PgwQLeUyjahI~IYbAm2Yazi50O6BE7-lPgYlthYiO~OPpFuaSP2FXBvI6dZ5MEwdCpA~sglDXYYWE6LczqSKKYaHKj4qi7zJdl0DiFMDd2AOhh2ImoSwC1QQ__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
+            "https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/ytnscience/index.m3u8"
         ],
         "headers": {
             "cookie": "ytnscience_replace_cookie",
@@ -310,7 +310,7 @@
         "name": "TVN드라마",
         "title": "TVN드라마",
         "uris": [
-            "https://tving-live-o2-ktcdn.tving.com/o2/v1/019d663b5fa81eb80e796d9bd9ca6/019d6643c8aa153d786553381d0d3/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTMxMTM0fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=ZgIe1tlg71tX42lKxY6~dA7foeioJapunZH-I1KnPc~7uqROxtNkx7-kUxt75bOPMl1zYdV7R1WFwH2oL4BzCkJjb5wWOKLunnZ7hjNAGQFzgZmYK2hWd2Gp8ivzq~tigGxBYGjLi7J3D6s-lB7RXROt3YXTp1aeQIdGWz9zVHlqeqFMMJWxyQpN78h1~s4BaNiKg6cPN37oDw3yIsXmrsdJnX6nINro6jVg-F7voc3pGzMS53v0M7RnHpi3aYIVc8i2f88rLmyN2PCiZfMUuSlH7Weom-KSL-EApTe9RKxPx3-RxIPKegJ0pevdcq0qGVO4OzRw7z4jqcDcFFOwGQ__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
+            "https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/tvndrama/index.m3u8"
         ],
         "headers": {
             "cookie": "tvndrama_replace_cookie",
@@ -323,7 +323,7 @@
         "name": "TVN쇼",
         "title": "TVN쇼",
         "uris": [
-            "https://tving-live-o2-xcdn.tving.com/o2/v1/019d663468df153d786553381d0cf/019d663eb5471eb80e796d9bd9cac/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTg5MzExMTEsInBhdGgiOiIvbzIifQ.mfJN9Tgwfh1b9CrIt3aYljwFjG4ulotwiJRPTYu_Zb0"
+            "https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/tvnshow/index.m3u8"
         ],
         "headers": {
             "cookie": "tvnshow_replace_cookie",
@@ -336,7 +336,7 @@
         "name": "TVN스토리",
         "title": "TVN스토리",
         "uris": [
-            "https://tving-live-o2-xcdn.tving.com/o2/v1/019d6bc0c1ac153d786553381d0e9/019d6bc4668b153d786553381d0ec/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTg5MzExMjMsInBhdGgiOiIvbzIifQ.Iae7ZqpYTodDC33Gsdv9BBiUSLs7cmklcq17lDZAYdo"
+            "https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/tvnstory/index.m3u8"
         ],
         "headers": {
             "cookie": "tvnstory_replace_cookie",
@@ -531,7 +531,7 @@
             "https://skbcdn-aws-live.cdn.wavve.com/live/2I/0000000E07/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
         ],
         "headers": {
-            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvMkkvMDAwMDAwMEUwNy8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTA2OTA4fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=c6R06jyOCVMYkHIUHkBPOuNeSx01TWp1XElKXTCRTsbx~rfCUu1XAvknmeZ17cA3qBwo10AhmKoxxe4GzrVgWQGqj8xPcfuBj-jXZZFSwutXwoVQeYSqxBask8KHZBkwa8NLw4kkiBiVs9Ual4RD8XnOKo7aQRm12BlDEieKMAA_; Key-Pair-Id=pub_wavve.skcdn.net",
+            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvMkkvMDAwMDAwMEUwNy8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTUwMjY4fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=dhNw3xZWR7PMQz-Ot6cBzwpr3mEixP6mqji-V-mOwPgNjfadClfd-wlc6Ih4RXZn6v2V7M7MN0d740ysdtUbpy~es1c-zrW9azcIXYXA~EUGlPke51zaCbl2UvUddh~7P73bT-PX3~dGrUDYl8iVU3QlpiXbFTW3PLddy9fU0DU_; Key-Pair-Id=pub_wavve.skcdn.net",
             "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
         }
     },
@@ -544,7 +544,7 @@
             "https://skbcdn-aws-live.cdn.wavve.com/live/55/0000000M02/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
         ],
         "headers": {
-            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNTUvMDAwMDAwME0wMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTA2OTM5fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=BJrvFAuryLmSBfMZqh54Z~jQ7I0Ac-StNcUgi~MOJ~wIg2nPLReYXzQ3UbJKW4on73wTUoxGI8mPsD4AdSQGXy013W-RMcgqANC3dRZxkegJdoQIInOPO9zYuzNb49D9nsFDlZ9BUSSq7gd1Y3e35WID-XtGBwFDCzz5oO4k7a4_; Key-Pair-Id=pub_wavve.skcdn.net",
+            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNTUvMDAwMDAwME0wMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTUwMjk5fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=t3Y52BooJ2uDl8lMvtWFPYy1DyKb2dzeiFykOVCTD6JIcnv-erJta-mQ3LqTB1ijV-cN~8ZB8Y4LilTW5R2LkZdO0iCIe3mW~zaQqH7-EP~lDvjg7aWmb3P17f-hIb419iZ21~n-0DMz3uF27psj2jR9tKCC0aoyLtzmU18H4sQ_; Key-Pair-Id=pub_wavve.skcdn.net",
             "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
         }
     },
@@ -557,7 +557,7 @@
             "https://skbcdn-aws-live.cdn.wavve.com/live/55/0000000M03/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
         ],
         "headers": {
-            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNTUvMDAwMDAwME0wMy8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTA2OTQxfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=LcT5k8YCJPW7d5B1zAuckl9Im4dwaLI3eSVzjY1j9jbV406adIPMnpeLmatVGH8xGkucSwTWlcje52Un6bZr1cWoso6rzKcr9qYxMY1VMkByS2Q6rOHu0Ajw1zmkj7Elf4yMyA7~n67thGT4~7AELKaX6TH93yPvCIF6vvk31f8_; Key-Pair-Id=pub_wavve.skcdn.net",
+            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNTUvMDAwMDAwME0wMy8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTUwMzAxfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=JXNYPzhSPyiOrRBxVhoj9RjHjLicBhHuroQzZnKLRXHj2Z4drADR-KEBoXevv~ULnoYTls4xnyt52Za3Ak54RUcSwmSfYdEi2Nmuc6q-rNzPn-YqAj8CSgirDgjgJPPZ9q8WdHGXKKqyq7I~LpwqkZi-mznfKhGbj4L9ekr62hw_; Key-Pair-Id=pub_wavve.skcdn.net",
             "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
         }
     },
@@ -570,7 +570,7 @@
             "https://skbcdn-aws-live.cdn.wavve.com/live/55/0000000M06/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
         ],
         "headers": {
-            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNTUvMDAwMDAwME0wNi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTA2OTQ0fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=tglhmNQtGppIalH4Kc52cG97L3j7Xykat9Mo18osgRVdjOlyhi5KbOUKZYozP-EeoTMiWK51Luu1pEUlo12tvaRr3wkYu~ciFLXw9Rfz25ATWNDR~JbrCrhJk-~CoejbABEHz3kXoYfbsYJISkU72LRhKmjcT4hJgT8fs007Q8M_; Key-Pair-Id=pub_wavve.skcdn.net",
+            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNTUvMDAwMDAwME0wNi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTUwMzA0fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=MM7fC3VYUpp-uoGRi1h9D8S7ADe5jvqz8jpJkaO6fSwW~dLcKT-rMDqS3AKIVscPMSsNedwUZIpvhj2I3fAejENi2atwwFA5oJsA4yksz~Bz3zUmmdvB3H8wI06ofvKsoOk-nLqkVxg9QrAVBSjNr5y0BWYFxF3rmsrgxSCzREU_; Key-Pair-Id=pub_wavve.skcdn.net",
             "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
         }
     },
@@ -583,7 +583,7 @@
             "https://skbcdn-aws-live.cdn.wavve.com/live/55/0000000M14/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
         ],
         "headers": {
-            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNTUvMDAwMDAwME0xNC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTA2OTQ2fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=YkfuOHzguGaDGgexwEMeipUJAwZO25ObNv2DlQmj0lKOgbkXYxtRh1Ave8sc-xzLz2lT8buAd9KgXs5qOxIDtEHCbIVgo6zH8jc6tsxs9~rPvyMcaDnxxlS~wPp8InhNgicUEazpac-PELp44btBVvdjgEdMQb6DvtvRUcA1LgA_; Key-Pair-Id=pub_wavve.skcdn.net",
+            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNTUvMDAwMDAwME0xNC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTUwMzA2fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=Pm78d8Xr~6hpWZt7djsvMVSzvnzWyZs3WXmvLLGqvH7QIzp7Dpfz~U0RQ7EUuKztkIap2W0MQNH2G7-kZlgGrkHfCNVSzA33MPNIA5CpPxKJ~Y9IsfCk8oJZco3Sq~KwC8l~dhXjGnfdL6~hPOpe2Fkpeocdu3CVex1X0JEtoZo_; Key-Pair-Id=pub_wavve.skcdn.net",
             "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
         }
     },
@@ -596,7 +596,7 @@
             "https://skbcdn-aws-live.cdn.wavve.com/live/5L/0000000S14/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
         ],
         "headers": {
-            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNUwvMDAwMDAwMFMxNC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTA2OTUzfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=dpbwKScUcWdoYokTqiaWaQ-br~kfTW2Zf51ogxF-gv3BnCAIgE7yucwz5KPwA0Md4-dHVgCXXyynpSAWN1Fuc~yZ8ekvgE~jd9gchH9kVYlmOMuBQ9BPMyXlvlc4O6NdIFHmWYv4AE8bPtiReuv-q0wZnFqYfFU9Mxtx9MF-Okk_; Key-Pair-Id=pub_wavve.skcdn.net",
+            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNUwvMDAwMDAwMFMxNC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTUwMzEzfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=itsKccPmzVLVUQTOO7zh1Rg6KtbmUO535AmCqqaSgq3Ci-tpAG-itomdVr61lvq9l2eKwG7JJdZ3o~qpEcYWrgzQxpd2g2plAuHl12blxVW6dVepHKsAhw2w-2yRpiZwJ7ATwz9RrjAbPnIpmnwWLGyEavv~qEvpzyjZ5r6zHso_; Key-Pair-Id=pub_wavve.skcdn.net",
             "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
         }
     },
@@ -609,7 +609,7 @@
             "https://skbcdn-aws-live.cdn.wavve.com/live/40/00000F6301/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
         ],
         "headers": {
-            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNDAvMDAwMDBGNjMwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTA2OTU1fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=rsfHjVfWXilBba3he85BFp3qV8GBV9seyGzLXXbQ51kLlTKlAVLnMVGTpikSuntfoIkDwwd9qny4SiY~OagjJb4p7YURQUb2Jd3ZILRHbU0gMe6v2PMCzpFJ9xE4I-z4xKVh5wfgoTaU0dxAhBXwjyPPrGSSSPyLDg-0zIkYDmo_; Key-Pair-Id=pub_wavve.skcdn.net",
+            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNDAvMDAwMDBGNjMwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTUwMzE1fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=ViHOWsgKwVb5wg2VyCdrM~quTLKSNeqnALm806xSI77xsi2SsvtEF3pwU3meqBExmjAf~aJhcdU7AaYhu1calnwpJyCS~MIz7O61VfTyoYZ6ui-~FVE~Xx4sH5oc5ZpYLwbS-m3yi9Da08XOpq48uz9ZUVn4MghEIORHZ1dUHc8_; Key-Pair-Id=pub_wavve.skcdn.net",
             "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
         }
     },
@@ -622,7 +622,7 @@
             "https://skbcdn-aws-live.cdn.wavve.com/live/2I/0000000E05/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
         ],
         "headers": {
-            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvMkkvMDAwMDAwMEUwNS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTA2OTYzfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=dut1SHym1AP7Pi0x6SpUxWooGSSHW4ikSM37D0RET9FKh6LSHUPPVn~ZaBNfv6SlgqMwoQIT02rR1HOH1XN5pTn-dJgjIlDoSBlBgGgdIXkveni9ttGQSYPyFHt7RjBFqG~kinqOf7SbMcbCIx3Cvj-vkO-UpC-gpJvXAsn1AO0_; Key-Pair-Id=pub_wavve.skcdn.net",
+            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvMkkvMDAwMDAwMEUwNS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTUwMzIyfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=EaQOM9irQ7XX0ds~I3FLXQREkAqhq6zN3OuG6dTs8~zqGR8eBHtGqXh6ke7R14vUycUlAOayrh~0-NRcb7elfwo8oEjyBa0ClzyjbP~Gx8UumrAIjpZ4NovLjdBM2VzxwONf2vLv1FFGwtrbuRRgjeE1dVGcn6uGIrNtSwGUNjU_; Key-Pair-Id=pub_wavve.skcdn.net",
             "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
         }
     },
@@ -635,7 +635,7 @@
             "https://skbcdn-aws-live.cdn.wavve.com/live/6F/00000C4402/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
         ],
         "headers": {
-            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNkYvMDAwMDBDNDQwMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTA2OTY1fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=XUnD8g~-SQRj4Uv7BkircbXOhXu7I2uOCHwa~v-onjWzW5dFdfHo-oeskZlsrb8nlXah8DSqbwspvhpynRXTRI51908sOxfZgEjJWMfklBoDfa9okCJ04O5EbWqyRR2dMVrE~PlXU68GsmYcCBn5Xdkt0PwGkl0lKO7iT8NpbQ4_; Key-Pair-Id=pub_wavve.skcdn.net",
+            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNkYvMDAwMDBDNDQwMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTUwMzI1fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=uidvFATdfKfES5q4aDdELVkAQfPdMbPfITvP7ebbEf9SIWLGnDBhd7rcOv6zZzPwIq7zFQb3ts3xMTNdU~VXjBPAXJcYaIWdpJO08dvXsspWl9c4iq6YR8i9vZyDxhXVAA3A0sJUzM1qVR8Z6p5NGyUURPxz1UN1a5oCFwQlyXo_; Key-Pair-Id=pub_wavve.skcdn.net",
             "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
         }
     },
@@ -648,7 +648,7 @@
             "https://skbcdn-aws-live.cdn.wavve.com/live/11/00000C6802/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
         ],
         "headers": {
-            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvMTEvMDAwMDBDNjgwMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTA2OTY3fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=qEnVRE4miEfJoxHLjmsbyqpdfOtf7gWgIHatndYOKgWG67NwZUT23MqG8EPLhsNUmpw~rrv7UWvd9n~QVmEDMeNdqZvbwllS~rVxqgBrTSc6VbH3I26R9ej58yIUSgsw2TTTOF2kfAYe00s5S63u2g6GGQdXstAMprXe~cTrVTA_; Key-Pair-Id=pub_wavve.skcdn.net",
+            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvMTEvMDAwMDBDNjgwMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTUwMzI3fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=YtuHmg5TZAOYYH7QAuiRqaGVMDHvadkGtvbTAv6BhWTsusjJfYV4Cwe1zhEBihPhRu-v57nqYbRJMody8yMSUnXyCi2sgJ8K5dCaGGeGUtfJL2lTzPu2xK4FzR-mxFWyixhDeEe~iQLUGaGJTkOFNYROWgwQew8Rd235L1KspOw_; Key-Pair-Id=pub_wavve.skcdn.net",
             "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
         }
     },
@@ -661,7 +661,7 @@
             "https://skbcdn-aws-live.cdn.wavve.com/live/HL/00000J2801/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
         ],
         "headers": {
-            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvSEwvMDAwMDBKMjgwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTA2OTcwfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=tpRbROe8XnPfmJJRa1qjndCe99Esq-w6xFrj6Y8QBf9KX3ycvOtiQ0NPqTey0oisJshfjppmJ5DsAbil0JT-CtYu0IVn4lQP7h7BDCOY3m6kPWRcOAaIvfh-YPsnDxRdfgBKQiMT17y8GLq-~FpNKowZqNa6NtfHX7nwOauygZo_; Key-Pair-Id=pub_wavve.skcdn.net",
+            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvSEwvMDAwMDBKMjgwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTUwMzI5fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=e2xK85yHVhMWaU~Q8jxGeJvXEETu-MzXPAmihM78YQp~Zh3zPbisX8PTEC7mR4vPn5OWfdfx1OGGYDe7Zc0R93obM2GZR56KdGDEn7Vp946tbfiRKARtKVnlsaUruI76C55uBevnIPNij8GFTTpYI6XZ011IZVAH8hVphCtnS6E_; Key-Pair-Id=pub_wavve.skcdn.net",
             "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
         }
     },
@@ -674,7 +674,7 @@
             "https://skbcdn-aws-live.cdn.wavve.com/live/5L/0000000S06/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
         ],
         "headers": {
-            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNUwvMDAwMDAwMFMwNi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTA2OTcyfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=kLNJImn8jevofoCokeqTdwmKzo3J07YdX81Ek2k~0BU~BqT1HWkkZxG6vzZ0i8ZblKacPLhRyhp-~GfwaFhoLeS4JsrGgMim8EwlampMC~JHNrCagM93nN7TF-UnUaLC~4WCpkPFm08P~QV35c8lh2bYKwvvOKpznnrEx1mQtMc_; Key-Pair-Id=pub_wavve.skcdn.net",
+            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNUwvMDAwMDAwMFMwNi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTUwMzMyfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=WGXNVoNxOIY9BmvbuIKpCbwsja6B1iXgT-44nzwmZzTjkfFB72pZ8NRwOzM3Lez96-m9PL42EpUEk9VxBB9sfehNBUsuh5BtZM7fU0GnkimYgetvHysmdnHrWDFZDyQObggqfF3N35L2VuDC8CsK7wuGN1Frqxie2kHbC~G4FEo_; Key-Pair-Id=pub_wavve.skcdn.net",
             "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
         }
     },
@@ -687,7 +687,7 @@
             "https://skbcdn-aws-live.cdn.wavve.com/live/61/00000F2001/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
         ],
         "headers": {
-            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNjEvMDAwMDBGMjAwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTA2OTc0fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=fY6MAkKYlq0~dmBs7Yxhfbw~izy7i~8xgrxdli2dGvWtBB4hc6MGkep9NyWjxBtYMcgshxyNMltHW~RG6R9c1tdpx9UtJG0mWR0GLTHyo3FgL2RfI~G8TIbTrHE9lS7UaYYUTRC67X42DjbH5PfOBgqqM4jnT2kY1zHfgZc7HDo_; Key-Pair-Id=pub_wavve.skcdn.net",
+            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNjEvMDAwMDBGMjAwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTUwMzM0fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=HnWIDN545DAy7-yHmoYWsN1eowz9w~66X1ujrgHj8LOprlIfO48o~5lUpyJ5sGx2tLXw8ZFMjo269HJg-Xc5f9Kjj3I90zxbGaj9kT~sMUbPVv4lzDF27FzYJ-nxfWW82iUCH6pnSRf6ETyP6yuRdCFe8cn3EK2G1US6SOmrUso_; Key-Pair-Id=pub_wavve.skcdn.net",
             "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
         }
     },
@@ -700,7 +700,7 @@
             "https://skbcdn-aws-live.cdn.wavve.com/live/33/00000F2101/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
         ],
         "headers": {
-            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvMzMvMDAwMDBGMjEwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTA2OTc3fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=sMs-OGQJILLK8VlCeYeHgb7qowIFFFmhvuPMFrz8rTiaYsDlWs5NNaC0Ytc~yDcXOnSliPK4-Z3s-TVnmU--qUlI0kWLCuLqYTJrrjzMUXtAiU~PzpfkGEUAln2AvN74T8HTcqkvHBw5YTCywkthZIv~TV-73b~~OXXCcworVD8_; Key-Pair-Id=pub_wavve.skcdn.net",
+            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvMzMvMDAwMDBGMjEwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTUwMzM3fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=ScN67LKljKo5iWTfYJDcb4wHmFJnZwICuIEELJjMgbPqqSSABFTLRoGARODPHAOvulWIVdK1hkirEVU12QIL2fr5SM0hlce59yW~-5BfRa2JSz5rDh7pa8H80jPl3ysna-He4nsGBXRWSiITVnjkXNtys8DpTDmYBiArXjcqUHw_; Key-Pair-Id=pub_wavve.skcdn.net",
             "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
         }
     },
@@ -713,7 +713,7 @@
             "https://skbcdn-aws-live.cdn.wavve.com/live/6F/00000C4401/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
         ],
         "headers": {
-            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNkYvMDAwMDBDNDQwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTA2OTc5fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=WjKJbYVUNMnN1G-AwJMx9357WszRoUECsnyiHYPEWa2T9YYyujeWu320CS-ygjZOFjVUNAFOJPTGCJuEsOIyqNyWl8T2y1TJfLD77NmzbZgnm9s5jA9gunNa8pBX5UDkjhRuzJcQzcF2TVZjr6r2dq4w5PeAAjCeiZFgZ68GiaQ_; Key-Pair-Id=pub_wavve.skcdn.net",
+            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNkYvMDAwMDBDNDQwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTUwMzM5fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=lJMc3E2gYpeQoBN1NxHFiJ83wrtNwmI0~8qaVwAmSGOZJwUnvO-tzB5QBPipD1csTA6TOw1INu0J-7MDLchiwdNMa3QdRgtaLmb2VGUZZxo~ITGLk7ofTXdt3~8K27SQSr26MNu4RtB9tTF3FIay3focarYMTV1n83NGwDnw6hg_; Key-Pair-Id=pub_wavve.skcdn.net",
             "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
         }
     },
@@ -726,7 +726,7 @@
             "https://skbcdn-aws-live.cdn.wavve.com/live/64/00000C4101/SDR_AVC-HD_ABR-TS-KO-221026000000.m3u8"
         ],
         "headers": {
-            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNjQvMDAwMDBDNDEwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTA2OTgxfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=paPticHjEiUvh-KIFr1Lltqu8EdvlL9-xeTWWzzyYOKO5Zc1Eg-TQotVQmuQ3Pp229nYHu7GhYfy872wQaxbLp63MhdS8jcN7EIHJkITzYzD2ZfXxSCDkAqobKu5q6gE0fQ2nlvh7gG9vN8Xprm8Ub7Muw4KO8lie2PdhLaTojw_; Key-Pair-Id=pub_wavve.skcdn.net",
+            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNjQvMDAwMDBDNDEwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTUwMzQxfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=Xt3Qf388mv3Tkrk-upU3-XCOesmQVRQ7mkHmn6dcdeT93EErzwQ8zebuPW8Ro4pNtKmTccgtgsdm3G-qF1KhhSYLTEnyUNoZbNB0bckkNIsyCRTXp4dGPwiOIOqtljb0~gpEAwKtzgsB~mgrJJvbeBRIYVLQPaImDIZjCP4P0-A_; Key-Pair-Id=pub_wavve.skcdn.net",
             "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
         }
     },
@@ -739,7 +739,7 @@
             "https://skbcdn-aws-live.cdn.wavve.com/live/66/00000C5601/SDR_AVC-HD_ABR-TS-KO-221026000000.m3u8"
         ],
         "headers": {
-            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNjYvMDAwMDBDNTYwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTA2OTg0fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=ihxT-YDOUIV9vWjj7o28KGDSg-plQ5qh-av9tk0ZlNUNPHl6o2KX9p1Ft8M8gT6u7jduFk93YZea1sHJL80sqLadb5~FLc0RDpHvxGJcQCUQ3RJerTTKZmCO3RTaMMI-ujfF60JLbNJ-F-d2pNbPIMMsTqetGFat0TTOI64MnCc_; Key-Pair-Id=pub_wavve.skcdn.net",
+            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNjYvMDAwMDBDNTYwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTUwMzQ0fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=jSwGLS416GKSJK5VuXlci2Oc1hxfH-ChyVCnc9oGofZqDtRiwXwJ897q4igBwHM-e21VzdCccB6EPR~msythb5FP1APxt4gXigOXb0KeezxGAqaQ4aCVYmdCvDqQJV9EY6ynViPOF2d-f0Bkk09rb2oDkHoJ3xm8fVYwbPkLiPQ_; Key-Pair-Id=pub_wavve.skcdn.net",
             "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
         }
     },
@@ -752,7 +752,7 @@
             "https://skbcdn-aws-live.cdn.wavve.com/live/63/00000C4201/SDR_AVC-HD_ABR-TS-KO-221026000000.m3u8"
         ],
         "headers": {
-            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNjMvMDAwMDBDNDIwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTA2OTg2fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=WbvMrsJ~yJckBO5gHV3riKlIl2aUtpRiqHz5z0jyuXSHRTmfruhyqPOf9szR3ekcvgX7ObBNYvpDfR70VRW8AxOHnC~A7Kteu9ImfZ3yNhrta1yHZyBYeDvvvusxD4tpuwWcrsHnP7WVB6YIgeiKrzFw3T9sd96b1xLsO3t-4YI_; Key-Pair-Id=pub_wavve.skcdn.net",
+            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNjMvMDAwMDBDNDIwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTUwMzQ2fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=pp1d5U7r8uA~ZOmT1sR-8k4E-DAiiD4f4B4G0rIP431tEF3s3ZS9Oz15sweUSB7ljA08MFadv01bbheVXW8vUD24Hzd~FjTJvLw0gljns7SfwCPRUmycDrMoNC8CqP3rBTS5VelCAIPcpu77EoxGg0WC-L7xGmhALSnicQiLeNQ_; Key-Pair-Id=pub_wavve.skcdn.net",
             "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
         }
     },
@@ -765,7 +765,7 @@
             "https://skbcdn-aws-live.cdn.wavve.com/live/65/00000C8301/SDR_AVC-FHD_ABR-TS-KO-221026000000.m3u8"
         ],
         "headers": {
-            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNjUvMDAwMDBDODMwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTA2OTg5fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=dhv-5gjnNoZAFPMsp4VZl0E-qvNqIpqh6iEniCSLhwHgdLljqC8vogamZ3PjIOowQrWNZsOPiQk8OqV4fcAXuPXF823MWMQ1I8lC-nD7ynOj-SAvAPj0Sh438psIZPZ-TsU1E7H2M5pe9lugOSMzmfiUgwLXCdbTdHKmapwmsaw_; Key-Pair-Id=pub_wavve.skcdn.net",
+            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNjUvMDAwMDBDODMwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTUwMzQ4fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=PVHw6~5B6aSsXkJDBK2Xu4uNFl5~iEbcFuuHqQLeZ0I8wnoCU~y2f0Yx-xwdhul2bw6aJRmUHvmeF1JdNKd8TM7NBZi6pa~l4GJZbNnUScB-Mqlc3QhHiUKSbp92TWRe1otTvxL7WghjkOEiAwJTTSQIutOnElsQceokXggphnk_; Key-Pair-Id=pub_wavve.skcdn.net",
             "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
         }
     },
@@ -778,7 +778,7 @@
             "https://skbcdn-aws-live.cdn.wavve.com/live/4Y/0000000K15/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
         ],
         "headers": {
-            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNFkvMDAwMDAwMEsxNS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTA2OTkzfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=YzIqy6Oif5CKVovdbXLJ0jhSYCfyI7yWvHnwVJb5YqbpzI-VsrgFr7tbtxR9rif2GAl9mYJTm1jnIjsHd71YLR2GNSuHRDn3qi0wNTpzJ8IgbPmLgGwB13bjIV7NdOPo6i0-jy672uxeatRLJmN-hJR45PUa0GqjycseApLm1j0_; Key-Pair-Id=pub_wavve.skcdn.net",
+            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNFkvMDAwMDAwMEsxNS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTUwMzUzfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=d5LBg2H3OszgeLc8yJW3PC4PZLQa2~pE0HBog~ZJ8aq79fgc88Tzzi1dPIBFMMSUS67dkf-e0bu0eHKHBV8DSgjwgLMkmxjT3SACZF39uzkfiH02Ca52XM8jD1BsJDWqg4mhnJic2vLJMTZxz6R9J6h1iF5xWMTR~BnCKIcEOQQ_; Key-Pair-Id=pub_wavve.skcdn.net",
             "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
         }
     },
@@ -791,7 +791,7 @@
             "https://skbcdn-aws-live.cdn.wavve.com/live/55/0000000M12/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
         ],
         "headers": {
-            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNTUvMDAwMDAwME0xMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTA2OTk2fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=m70UJv~GLVymX7MqYWCfSmIO1FZg4bAgkilrRW-3NmODhZAA61-mjJIk3v~OH0FejnlaPZTlK~UbTTg~9guU3t3ZStE~TJNW1kxRICW03zpOovhghAjhWiI~zn0wice7o9Gl36PyV9VkqBU5ZvbEGYghsuDnwfrNOpakbzlcDgc_; Key-Pair-Id=pub_wavve.skcdn.net",
+            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNTUvMDAwMDAwME0xMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTUwMzU1fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=Iqz~HSd3dDIy~LVffsoWol2WbhDQ7G0MSs8lpiXkvmkwKiHhwzhOvp~OjJDdf08gmdl7O2SnvuiypUNzwZtggdp5dszE4M2CT02JWgZ55Lz4ffYtgJsgf12mmCYPQAZ1E5iBrjNY8SeqYD~lruN9rWS7lFQDtMlTEKzOmtyRLcU_; Key-Pair-Id=pub_wavve.skcdn.net",
             "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
         }
     },
@@ -804,7 +804,7 @@
             "https://skbcdn-aws-live.cdn.wavve.com/live/55/0000000PM2/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8"
         ],
         "headers": {
-            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNTUvMDAwMDAwMFBNMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTA2OTk4fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=rdGRB7E7uM2PB5zz5pMg36ee3srujS6zCufQxpSmxx-zZMV90mYYYMhskbMTcbqmvMAt-x2RBo~Dl5M53qBQtQYQBp3XeV0SdndayIFkIBLsH3N1KKDJUwjAzUzX13O52tDZdud5-f2EG8V0niGJjJ3HGD9R-8nkSxCOCYI-biA_; Key-Pair-Id=pub_wavve.skcdn.net",
+            "cookie": "Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNTUvMDAwMDAwMFBNMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTUwMzU4fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=caMocpcZUARkxI4ElhxkDVfCuEGZ1RdWSTTQAUpUbNZrBsqMCkDWBXsnx42kCCbEruboy1OC4asm~WQdcNWUZzJmRsP612reTomZEmDkuEaBdtic1ktvZU-JUNgqeLhhTa~t3qYM67P0tK8soi9wZqI72iVZbW9pBJcA3KMB0ow_; Key-Pair-Id=pub_wavve.skcdn.net",
             "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
         }
     },
